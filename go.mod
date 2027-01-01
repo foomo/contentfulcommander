@@ -1,12 +1,12 @@
 module github.com/foomo/contentfulcommander
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/foomo/contentful v0.6.4
 	github.com/stretchr/testify v1.11.1
-	golang.org/x/sync v0.19.0
-	golang.org/x/text v0.34.0
+	golang.org/x/sync v0.21.0
+	golang.org/x/text v0.39.0
 )
 
 require (
